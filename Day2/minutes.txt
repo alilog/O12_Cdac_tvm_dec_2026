@@ -1,0 +1,14 @@
+Day 1
+Artificial Neural Network
+Neuron and Perceptron
+Types of NN
+Loss Functions
+Gradient Descent
+Bias
+Parts of ANN
+Intro to pytorch
+
+
+Day2
+
+

@@ -1,0 +1,9 @@
+Artificial Neural Network
+Neuron and Perceptron
+Types of NN
+Loss Functions
+Gradient Descent
+Bias
+Parts of ANN
+
+
