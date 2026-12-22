@@ -1,0 +1,51 @@
+Session 1
+• Introduction to Deep Neural Network 
+• Neural Network and its applications, Single layer neural Network 
+• Activation Functions: Sigmoid, Hyperbolic Tangent, ReLu, Overview of Back 
+propagation of errors 
+
+Session 2
+• Introduction Deep Learning and Neural Networks 
+• Practical Application of Neural Networks 
+• "Hello World" of Neural Network (Logistic Regression) 
+• Cost Function 
+• Activation 
+• Gradient Descent for Logistic Regression 
+• Back propagation 
+
+Session 3
+• Introduction to Tensorflow 
+• Introduction to Pytorch 
+• Comparison of Tensorflow and Pytorch 
+
+Session 4
+• Sigmoid Model 
+• Sigmoid Loss function 
+• Introduction to Learning Algorithm 
+• Deriving the Gradient Descent Update Rule 
+• Probability Interpretation of Sigmoid Output 
+• Sigmoid Evaluation Metrics 
+
+Session 5
+• Shallow Neural Networks 
+• Hidden Units and Hidden Layers 
+• Activation function- Tan-h and ReLu 
+• Forward and Backward propagation with a hidden layer 
+• Deep Learning notations and Neural Network Representations 
+
+Session 6
+• Parameters vs Hyper Parameters 
+• Regularization 
+• L1-L2 normalization 
+• Frobenius norm 
+
+Session 7
+• Dropouts, Early Stopping 
+• Data Augmentation 
+
+Session 8
+• Vanishing Gradient and Exploding Gradient problems 
+• Gradient Checking 
+
+Session 9
+• Batch Normalization and other methods for data normalization 
