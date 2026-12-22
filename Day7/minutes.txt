@@ -49,3 +49,6 @@ Session 8
 
 Session 9
 • Batch Normalization and other methods for data normalization 
+
+# Session 11 
+• Optimization Algorithms, Adam & Mini-Batch GD 
