@@ -1,0 +1,20 @@
+Dataset Choice: t20_match_outcomes.csv (60 Records)
+A 60-row dataset predicting Match Win (1 = Win, 0 = Loss) based on 6 engineered match telemetry features:
+
+powerplay_runs: Runs scored in the first 6 overs (25–75)
+
+powerplay_wickets: Wickets lost in the first 6 overs (0–4)
+
+death_over_economy: Bowling economy in overs 16–20 (6.5–13.5)
+
+dot_ball_pct: Percentage of dot balls bowled (22%–55%)
+
+boundary_rate: Boundaries per 10 balls (0.8–3.2)
+
+dew_factor: Evening dew index (0.0 dry to 1.0 heavy dew)
+
+Why this dataset works well for Sessions 1–9:
+
+Small-sample challenge (60 rows): A standard 3-layer MLP will rapidly overfit 48 training rows unless students apply L2 regularization (weight_decay), Dropout, Early Stopping, and Tabular Data Augmentation (Gaussian noise injection).
+
+Non-linear interactions: High dew_factor interacts non-linearly with death_over_economy and dot_ball_pct, rewarding a multi-layer network over a linear baseline.
