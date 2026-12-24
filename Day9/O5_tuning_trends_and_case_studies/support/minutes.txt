@@ -1,0 +1,39 @@
+Tuning Deep Learning Models 
+• Deciding Number of Layers, Deciding Number of Neurons 
+• CNN tuning for better performance 
+• RNN/LSTM for Time Series Prediction 
+Trends in Deep Learning 
+• Echo State Networks / Reservoir Computing 
+• Auto Encoders, Convolutional Auto Encoder 
+• Extreme Learning 
+• Explainable AI using SHAP 
+• Introduction to Retrieval-Augmented Generation (RAG) 
+• Vector Databases and Embeddings (Overview) 
+• Applications of RAG in Enterprise AI Systems
+
+
+Deep Learning Case Studies 
+• Whale Identification (5k Classes) 
+Lab Assignment: 
+• Implement CNN using python and tensor flow 
+• Implement RNN/LSTM using python and tensor flow 
+• Apply SHAP to explain predictions of a trained neural network model 
+• Build a simple RAG pipeline using embeddings and vector similarity search on a 
+small document collection 
+
+
+session_16_tuning_and_sequence_slides.md
+session_16_tuning_and_sequence_deck
+session_17_trends_and_whale_case_study_slides.md
+session_17_trends_and_whale_case_study_deck
+
+01_tuning_cnn_and_lstm_timeseries_lab.ipynb
+02_deep_learning_trends_and_whale_casestudy.ipynb
+03_shap_explainability_tensorflow_lab.ipynb
+04_rag_embeddings_vector_search_lab.ipynb
+
+
+
+
+
+
